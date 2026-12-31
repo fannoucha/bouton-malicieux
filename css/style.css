@@ -41,3 +41,33 @@
     padding: 24px, 48px;
     display: inline-flex;
 }
+.engrenage {
+    position: fixed;
+    bottom: 16px;
+    right: 16px;
+    font-size: 28px;
+}
+. panneau {
+    position: fixed;
+    top: 70px;
+    right: 16px;
+    padding: 16px;
+    background: white;
+    border-radius: 12px;
+    animation: apparition 0.3s;
+}
+@keyframes apparition {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+body.plaine   { background-image: url("plaine.svg"); }
+body.montagne { background-image: url("montagne.svg"); }
+body.campagne { background-image: url("campagne.svg"); }
+
+@media (orientation: portrait) {
+    body { background-imae :url("plage-mobile.svg"); }
+    body.plaine   { background-image: url("plaine-mobile.svg"); }
+    body.montagne { background-image: url("montagne-mobile.svg"); }
+    body.campagne { background-image: url("campagne-mobile.svg"); }
+}
+
