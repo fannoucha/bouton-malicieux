@@ -39,7 +39,7 @@ bouton.addEventListener("click", ouvrir);
 const engrenage = document.querySelector(".engrenage");
 const panneau = document.querySelector(".panneau");
 function basculer(){
-    !hidden
+    panneau.hidden = !panneau.hidden
 };
 engrenage.addEventListener("click", basculer)
 
